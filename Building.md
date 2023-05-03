@@ -1,3 +1,1 @@
-# Building
-
 `cargo build --release`
