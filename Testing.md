@@ -1,1 +1,3 @@
-`cargo test --release -- --nocapture`
+```
+cargo test --release -- --nocapture
+```
