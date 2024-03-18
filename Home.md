@@ -31,6 +31,6 @@ If an TRAPI Query input does NOT meet the 2 conditions, then the CQS will return
 3. The responses from each template received from the Workflow Runner undergo a number of further transformations.  These include:
     1. Transform the Results such that a new Result is added where CQS is the Primary Knowledge Source and Auxiliary (Support) Graphs are added, preserving the Results from each curated TRAPI Query template.
     2. Then merge the responses.
-    3. Then Results are grouped
-    4. Then Analysis scores within each Result are sorted in a descending order
-    5. Finally, each Result is sorted by the max Analysis score in a descending order
+    3. Then the Results are grouped using like NodeBinding identifiers.
+    4. Then Analysis scores within each Result are sorted (descending order).
+    5. Finally, each Result is sorted by the max Analysis score (descending order).
