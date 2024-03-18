@@ -1,3 +1,6 @@
 Welcome to the CQS wiki!
 
-[Jason R. will be adding detailed technical documentation to this page.]
+The Curated Query Service is a Rust based RESTful web application.  There are 2 primary endpoint for submitting TRAPI queries:
+
+* /query
+* /asyncquery
