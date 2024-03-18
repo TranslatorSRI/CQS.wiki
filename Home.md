@@ -28,9 +28,10 @@ In the above example, the "n1" [Node](https://github.com/NCATSTranslator/Reasone
 If an TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) input does NOT meet the 2 conditions, then the CQS will return the input as is, with no further action undertaken.  However, if the TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) input DOES meet the criteria for further processing, then the following will occur:
 1. The "disease" identifiers will be extracted & used to populate more elaborate, curated TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) templates.
 2. Each curated TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) template will be sent to the Workflow Runner asynchronously.
-3. The responses from each template received from the Workflow Runner undergo a number of further transformations.  These include:
+3. Each received [Response](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L442) from Workflow Runner undergo a number of further transformations.  These include:
     1. Transform the [Results](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L599) such that a new Result is added where CQS is the Primary Knowledge Source and [Auxiliary (Support) Graphs](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L773) are added, preserving the Results from each curated TRAPI Query template.
-    2. Then merge the responses.
-    3. Then the Results are grouped using like NodeBinding identifiers.
+    2. Then merge the [Responses](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L442).
+    3. Then the Results are grouped using like [NodeBinding](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L635) identifiers.
     4. Then Analysis scores within each Result are sorted (descending order).
     5. Finally, each Result is sorted by the max Analysis score (descending order).
+4. Finally, the transformed [Response](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L442) is returned.
