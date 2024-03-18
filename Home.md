@@ -5,7 +5,7 @@ The Curated Query Service is a Rust based RESTful web application.  There are 2 
 * /query
 * /asyncquery
 
-These endpoints expect to receive a TRAPI Query that contain both an Edge with a "biolink:treats" predicate & a "knowledge_type" of "inferred".
+These endpoints expect to receive a TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) that contain both an [Edge](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L911) with a "biolink:treats" predicate & a "knowledge_type" of "inferred".
 
 ```
 {
@@ -23,7 +23,7 @@ These endpoints expect to receive a TRAPI Query that contain both an Edge with a
 }
 ```
 
-In the above example, the "n1" node contains an array of CURIE identifiers related to a Disease.  Remember that the relevant question being asked here is "What drugs treat disease X?"
+In the above example, the "n1" [Node](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L861) contains an array of CURIE identifiers related to a Disease.  Remember that the relevant question being asked here is "What drugs treat disease X?"
 
 If an TRAPI Query input does NOT meet the 2 conditions, then the CQS will return the input as is, with no further action undertaken.  However, if the TRAPI Query input DOES meet the criteria for further processing, then the following will occur:
 1. The "disease" identifiers will be extracted & used to populate more elaborate, curated TRAPI Query templates.
