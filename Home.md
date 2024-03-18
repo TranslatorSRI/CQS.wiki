@@ -29,7 +29,7 @@ If an TRAPI Query input does NOT meet the 2 conditions, then the CQS will return
 1. The "disease" identifiers will be extracted & used to populate more elaborate, curated TRAPI Query templates.
 2. Each curated TRAPI Query template will be sent to the Workflow Runner asynchronously.
 3. The responses from each template received from the Workflow Runner undergo a number of further transformations.  These include:
-    1. Transform the Results such that a new Result is added where CQS is the Primary Knowledge Source and Auxiliary (Support) Graphs are added, preserving the Results from each curated TRAPI Query template.
+    1. Transform the [Results](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L599) such that a new Result is added where CQS is the Primary Knowledge Source and Auxiliary (Support) Graphs are added, preserving the Results from each curated TRAPI Query template.
     2. Then merge the responses.
     3. Then the Results are grouped using like NodeBinding identifiers.
     4. Then Analysis scores within each Result are sorted (descending order).
