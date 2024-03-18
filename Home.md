@@ -29,5 +29,5 @@ If an TRAPI Query input does NOT meet the 2 conditions, then the CQS will return
 1. The "disease" identifiers will be extracted & used to populate more elaborate, curated TRAPI Query templates.
 2. Each curated TRAPI Query template will be sent to the Workflow Runner asynchronously.
 3. The responses from each template received from the Workflow Runner undergo a number of further transformations.  These include:
-* adjustedmerged together, results are grouped, Analysis scores are within each Result are sorted, & finally, each Result is sorted by the max Analysis score.
+** adjustedmerged together, results are grouped, Analysis scores are within each Result are sorted, & finally, each Result is sorted by the max Analysis score.
 4. The 
