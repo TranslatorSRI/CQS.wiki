@@ -25,9 +25,9 @@ These endpoints expect to receive a TRAPI [Query](https://github.com/NCATSTransl
 
 In the above example, the "n1" [Node](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L861) contains an array of CURIE identifiers related to a Disease.  Remember that the relevant question being asked here is "What drugs treat disease X?"
 
-If an TRAPI Query input does NOT meet the 2 conditions, then the CQS will return the input as is, with no further action undertaken.  However, if the TRAPI Query input DOES meet the criteria for further processing, then the following will occur:
-1. The "disease" identifiers will be extracted & used to populate more elaborate, curated TRAPI Query templates.
-2. Each curated TRAPI Query template will be sent to the Workflow Runner asynchronously.
+If an TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) input does NOT meet the 2 conditions, then the CQS will return the input as is, with no further action undertaken.  However, if the TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) input DOES meet the criteria for further processing, then the following will occur:
+1. The "disease" identifiers will be extracted & used to populate more elaborate, curated TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) templates.
+2. Each curated TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L253) template will be sent to the Workflow Runner asynchronously.
 3. The responses from each template received from the Workflow Runner undergo a number of further transformations.  These include:
     1. Transform the [Results](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L599) such that a new Result is added where CQS is the Primary Knowledge Source and Auxiliary (Support) Graphs are added, preserving the Results from each curated TRAPI Query template.
     2. Then merge the responses.
