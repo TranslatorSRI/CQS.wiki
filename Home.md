@@ -22,3 +22,5 @@ These endpoints expect to receive a TRAPI Query that contain both an Edge with a
   }
 }
 ```
+
+In the above example, the "n1" node contains an array of CURIE identifiers related to a Disease.  Remember that the relevant question being asked here is "What drugs treat disease X?"  
