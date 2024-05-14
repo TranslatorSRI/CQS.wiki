@@ -45,4 +45,4 @@ If a TRAPI [Query](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6a
 
 4. The transformed [Response](https://github.com/NCATSTranslator/ReasonerAPI/blob/e99de3f6afcfe65d8474336767fd23b744b6bd55/TranslatorReasonerAPI.yaml#L442) is returned to the ARS.
 
-An example CQS query can be found here: https://github.com/TranslatorSRI/CQS/tree/main/templates/example-cqs-mvp-template. CQS DEC endpoint: https://cqs-dev.apps.renci.org/docs/index.html. Workflow Runner DEV endpoint: https://translator-workflow-runner.renci.org/docs#/.
+An example CQS query can be found here: https://github.com/TranslatorSRI/CQS/tree/main/templates/example-cqs-mvp-template. CQS DEV endpoint: https://cqs-dev.apps.renci.org/docs/index.html. Workflow Runner DEV endpoint: https://translator-workflow-runner.renci.org/docs#/.
